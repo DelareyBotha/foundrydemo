@@ -1,0 +1,45 @@
+Response
+(
+	id='resp_0187c87f03365ee2006a1ecc3bc03c8195ad1c87fc6589a7b4',
+	created_at=1780403259.0,
+	error=None,
+	incomplete_details=None,
+	instructions=None,
+	metadata={},
+	model='gpt-4.1-mini',
+	object='response',
+	output=[ResponseOutputMessage(id='msg_0187c87f03365ee2006a1ecc3ccc7c8195a38ec1570ae0e1b3', content=[ResponseOutputText(annotations=[], text='Microsoft Foundry is an initiative by Microsoft designed to help organizations accelerate their digital transformation efforts by providing guidance, best practices, and tools. It typically involves consulting, training, and hands-on support to help businesses adopt Microsoft technologies such as cloud computing (Azure), AI, data analytics, and other modern IT solutions. The goal of Microsoft Foundry is to enable companies to innovate faster, improve operational efficiency, and create new value by leveraging Microsoft’s ecosystem in a structured and scalable way.\n\nIn some contexts, "Microsoft Foundry" programs work as innovation hubs or workshops where companies can collaborate with Microsoft experts to prototype and pilot new technology solutions.\n\nIf you have a specific context or usage of "Microsoft Foundry" in mind, please let me know!', type='output_text', logprobs=[])], role='assistant', status='completed', type='message', phase=None, response_id='resp_0187c87f03365ee2006a1ecc3bc03c8195ad1c87fc6589a7b4')], 
+	parallel_tool_calls=True,
+	temperature=1.0,
+	tool_choice='auto',
+	tools=[],
+	top_p=1.0,
+	background=False,
+	completed_at=1780403264.0,
+	conversation=None,
+	max_output_tokens=None,
+	max_tool_calls=None,
+	previous_response_id=None,
+	prompt=None,
+	prompt_cache_key=None,
+	prompt_cache_retention='in_memory',
+	reasoning=Reasoning(effort=None, generate_summary=None, summary=None),
+	safety_identifier=None,
+	service_tier='default',
+	status='completed',
+	text=ResponseTextConfig(format=ResponseFormatText(type='text'), verbosity='medium'),
+	top_logprobs=0,
+	truncation='disabled',
+	usage=
+		ResponseUsage
+		(
+			input_tokens=13,
+			input_tokens_details=InputTokensDetails(cached_tokens=0),
+			output_tokens=150,
+			output_tokens_details=OutputTokensDetails(reasoning_tokens=0),
+			total_tokens=163
+		),
+	user=None,
+	agent_reference=None,
+	content_filters=[{'blocked': False, 'source_type': 'prompt', 'content_filter_results': {'sexual': {'filtered': False, 'severity': 'safe'}, 'hate': {'filtered': False, 'severity': 'safe'}, 'violence': {'filtered': False, 'severity': 'safe'}, 'self_harm': {'filtered': False, 'severity': 'safe'}, 'jailbreak': {'filtered': False, 'detected': False}}, 'content_filter_raw': [], 'content_filter_offsets': {'start_offset': 0, 'end_offset': 156, 'check_offset': 0}}, {'blocked': False, 'source_type': 'completion', 'content_filter_results': {'sexual': {'filtered': False, 'severity': 'safe'}, 'hate': {'filtered': False, 'severity': 'safe'}, 'violence': {'filtered': False, 'severity': 'safe'}, 'self_harm': {'filtered': False, 'severity': 'safe'}, 'protected_material_text': {'filtered': False, 'detected': False}, 'protected_material_code': {'filtered': False, 'detected': False}}, 'content_filter_raw': [], 'content_filter_offsets': {'start_offset': 0, 'end_offset': 851, 'check_offset': 0}}]
+)
